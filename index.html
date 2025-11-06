@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gestor de Estudiantes</title>
+    <link rel="stylesheet" href="styles.css?v251103-1750" />
+</head>
+<body>
+    <h3 style="width: 320px;">Gestor de Estudiantes</h3>
+    <section id="estudiante">
+        <div>
+            <button id="estudiante_btAgregarEstudiante">Agregar Estudiante</button>
+        </div>
+    </section>
+    <section style="font-size: 10px;">
+        <h3>Estudiantes Registrados</h3>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Nombre</th>
+                        <th>Edad</th>
+                    </tr>
+                </thead>
+                <tbody id="estudiante_divEstudiantesRegistrados"></tbody>
+            </table>
+    </section>
+    <script type="module">
+        import Cl_index from './dist/CL_index.js';
+        new Cl_index();
+    </script>
+</body>
+</html>
